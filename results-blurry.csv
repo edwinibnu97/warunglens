@@ -1,0 +1,5 @@
+name,qty,unit,price_idr,confidence,needs_check,low_stock
+Indomie Goreng,12,pcs,3500,high,False,False
+Kopi Sachet,20,pcs,1500,high,False,False
+Teh Botol 450ml,8,pcs,5000,high,False,False
+Sabun Cuci Piring,2,pcs,8500,high,False,True

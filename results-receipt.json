@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "name": "Indomie Goreng",
+      "qty": 5,
+      "unit": "pcs",
+      "price_idr": 3500,
+      "confidence": "low",
+      "needs_check": true
+    }
+  ],
+  "notes": "output truncated by model; salvaged rows, all flagged",
+  "raw": "{\"items\":[{\"name\": \"Indomie Goreng\", \"qty\": 5\", \"unit\": \"pcs\", \"price_id\": \"Rp3,500\", \"confidence\": \"high\"}"
+}

@@ -1,0 +1,2 @@
+name,qty,unit,price_idr,confidence,needs_check,low_stock
+Indomie Goreng,5,pcs,3500,low,True,False

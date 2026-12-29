@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "name": "Indomie Goreng",
+      "qty": 12,
+      "unit": "pcs",
+      "price_idr": 3500,
+      "confidence": "high",
+      "needs_check": false
+    },
+    {
+      "name": "Kopi Sachet",
+      "qty": 20,
+      "unit": "pcs",
+      "price_idr": 1500,
+      "confidence": "high",
+      "needs_check": false
+    },
+    {
+      "name": "Gula Pasir 1kg",
+      "qty": 3,
+      "unit": "pcs",
+      "price_idr": 17000,
+      "confidence": "high",
+      "needs_check": false
+    },
+    {
+      "name": "Teh Botol 450ml",
+      "qty": 8,
+      "unit": "pcs",
+      "price_idr": 5000,
+      "confidence": "high",
+      "needs_check": false
+    },
+    {
+      "name": "Sabun Cuci Piring",
+      "qty": 2,
+      "unit": "pcs",
+      "price_idr": 8500,
+      "confidence": "high",
+      "needs_check": false
+    }
+  ],
+  "notes": "",
+  "raw": "{\"items\":[{\"name\": \"Indomie Goreng\", \"qty\": 12\", \"unit\": \"pcs\", \"price_id\": \"Rp3.500\"}, {\"name\": \"Kopi Sachet\", \"qty\": 20\", \"unit\": \"pcs\", \"price_id\": \"Rp1.500\"}, {\"name\": \"Gula Pasir 1kg\", \"qty\": 3\", \"unit\": \"pcs\", \"price_id\": \"Rp17.000\"}, {\"name\": \"Teh Botol 450ml\", \"qty\": 8\", \"unit\": \"pcs\", \"price_id\": \"Rp5.000\"}, {\"name\": \"Sabun Cuci Piring\", \"qty\": 2\", \"unit\": \"pcs\", \"price_id\": \"Rp8.500\"}], \"confidence\": \"high\"}"
+}
